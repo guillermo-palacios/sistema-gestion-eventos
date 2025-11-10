@@ -1,0 +1,24 @@
+# Archivos de build de Maven
+target/
+mdas/target/
+
+# Archivos JAR y POM generados
+*.jar
+dependency-reduced-pom.xml
+mdas/dependency-reduced-pom.xml
+
+# Archivos de registro y temporales
+*.log
+*.tmp
+
+# Archivos de IDE (IntelliJ, Eclipse, VSCode)
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Archivos de Sistema Operativo
+.DS_Store
+Thumbs.db
